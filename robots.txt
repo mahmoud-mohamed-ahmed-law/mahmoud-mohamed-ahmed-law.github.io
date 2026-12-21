@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahmoud-mohamed-ahmed-law.github.io/sitemap.xml
